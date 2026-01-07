@@ -124,6 +124,11 @@ const Navbar = () => {
               Services
             </a>
           </li>
+                    <li>
+            <a href="#gallery" onClick={closeMenu}>
+              Gallery
+            </a>
+          </li>
           <li>
             <a href="#contact" onClick={closeMenu}>
               Contact Us

@@ -40,6 +40,7 @@ import gallery_one from './gallery-1.webp';
 import gallery_two from './gallery-2.webp';
 import gallery_three from './gallery-3.webp';
 import gallery_four from './gallery-4.webp';
+import footer_logo from './footer-logo.png'
 
 export const assets = {
     about_us,
@@ -83,6 +84,7 @@ export const assets = {
   gallery_two,
   gallery_three,
   gallery_four,
+  footer_logo
   
 };
 

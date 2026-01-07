@@ -5,6 +5,8 @@ import About from "./components/About";
 import Services from "./components/Services";
 import Poster from "./components/Poster";
 import Gallery from "./components/Gallery";
+import Footer from "./components/Footer";
+import Contact from "./components/Contact";
 
 export default function Home() {
   return (
@@ -15,6 +17,8 @@ export default function Home() {
     <Services />
     <Poster />
     <Gallery />
+    <Contact />
+    <Footer />
 
     </>
   );
