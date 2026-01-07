@@ -1,5 +1,6 @@
 "use client";
 import { assets } from "@/assets/assets";
+import { Phone } from "lucide-react";
 import Image from "next/image";
 import React, { useEffect, useRef, useState } from "react";
 
@@ -81,15 +82,15 @@ const Navbar = () => {
           </li>
         </ul>
         <div className="flex items-center gap-4">
-          <button>
+          {/* <button>
             <Image src={assets.moon_icon} alt="" className="w-6" />
-          </button>
+          </button> */}
           <a
             className="hidden shadow-md shadow-gray-400 bg-[#FFD701] hover:scale-105 font-Ovo font-bold lg:flex items-center gap-3 px-10 py-2.5  rounded-full ml-4"
             href="#contact"
           >
             {" "}
-            Contact <Image alt="" src={assets.arrow_icon} className="w-3" />
+            Book Now <Phone />
           </a>
 
           <button className="block md:hidden ml-3" onClick={openMenu}>

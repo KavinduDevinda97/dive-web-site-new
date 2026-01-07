@@ -1,4 +1,4 @@
-import { Mail, Send, User } from "lucide-react";
+import { Check, Mail, Send, User } from "lucide-react";
 import React from "react";
 
 const Contact = () => {
@@ -7,8 +7,11 @@ const Contact = () => {
       id="contact"
       className="flex flex-col items-center gap-4 px-4 sm:px-12 lg:px-24 xl:px-40 pt-30 text-gray-700 "
     >
-      <h4 className="text-lg font-ovo font-bold "> Contact Us</h4>
-      <h2 className="text-4xl md:text-5xl font-ovo text-[#1765F4] font-bold">
+      <h4 className="text-lg font-outfit font-bold text-center ">
+        {" "}
+        📞 Contact Us
+      </h4>
+      <h2 className="text-4xl md:text-5xl  text-[#1765F4] font-bold text-center">
         We'd Love to Hear From You!
       </h2>
       <form className="grid sm:grid-cols-2 max-w-2xl w-full mb-3 gap-4">
@@ -55,7 +58,7 @@ const Contact = () => {
                              px-5 py-2.5 rounded-full hover:scale-105
                                transition shadow-md shadow-gray-400"
         >
-          BOOK NOW
+          Submit 
         </button>
       </form>
     </div>
