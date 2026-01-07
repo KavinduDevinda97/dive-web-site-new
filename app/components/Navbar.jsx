@@ -1,9 +1,11 @@
 "use client";
 import { assets } from "@/assets/assets";
 import Image from "next/image";
-import React, { useRef } from "react";
+import React, { useEffect, useRef, useState } from "react";
 
 const Navbar = () => {
+  const [isScroll, setScroll] = useState(false);
+
   const sideMenuRef = useRef();
 
   const openMenu = () => {
@@ -12,33 +14,70 @@ const Navbar = () => {
   const closeMenu = () => {
     sideMenuRef.current.style.transform = "translateX(16rem)";
   };
+  useEffect(() => {
+    window.addEventListener("scroll", () => {
+      if (scrollY > 50) {
+        setScroll(true);
+      } else {
+        setScroll(false);
+      }
+    });
+  }, []);
 
   return (
     <>
-      <nav className="w-full fixed z-50 bg-white px-5 lg:px-8 xl:px-[8%] py-4 flex items-center justify-between">
+      <nav className={`w-full fixed z-50 bg-white px-5 lg:px-8 xl:px-[8%] py-4 flex items-center justify-between ${isScroll ? "bg-white bg-opacity-50 backdrop-blur-lg shadow-sm" : ""}`}>
         <a href="#" className="flex items-center ">
           <Image
             alt=""
             src={assets.logo}
-            className="w-20 cursor-pointer mr-3"
+            className="w-10 sm:w-20 cursor-pointer mr-3"
           />
           <h3 className="font-BlackOps sm:text-xl font-bold tracking-wide">
             Divevora
           </h3>
         </a>
 
-        <ul className="hidden md:flex items-center gap-6 lg:gap-8 rounded-full px-12 py-3 bg-white shadow-md bg-opacity-50">
+        <ul className={`hidden md:flex items-center gap-6 lg:gap-8 rounded-full px-12 py-3 ${isScroll ? "" : "bg-white shadow-sm bg-opacity-50"}`}>
           <li>
-            <a className="font-Ovo font-bold hover:border-b hover:border-blue-400" href="#">Home</a>
+            <a
+              className="font-Ovo font-bold hover:border-b hover:border-blue-400"
+              href="#"
+            >
+              Home
+            </a>
           </li>
           <li>
-            <a className="font-Ovo font-bold hover:border-b hover:border-blue-500" href="#about">About US</a>
+            <a
+              className="font-Ovo font-bold hover:border-b hover:border-blue-500"
+              href="#about"
+            >
+              About US
+            </a>
           </li>
           <li>
-            <a className="font-Ovo font-bold hover:border-b hover:border-blue-500" href="#services">Services</a>
+            <a
+              className="font-Ovo font-bold hover:border-b hover:border-blue-500"
+              href="#services"
+            >
+              Services
+            </a>
+          </li>
+                    <li>
+            <a
+              className="font-Ovo font-bold hover:border-b hover:border-blue-500"
+              href="#gallery"
+            >
+              Gallery
+            </a>
           </li>
           <li>
-            <a className="font-Ovo font-bold hover:border-b hover:border-blue-500" href="#contact">Contact Us</a>
+            <a
+              className="font-Ovo font-bold hover:border-b hover:border-blue-500"
+              href="#contact"
+            >
+              Contact Us
+            </a>
           </li>
         </ul>
         <div className="flex items-center gap-4">

@@ -40,12 +40,12 @@ const About = () => {
             {aboutCards.map(({ icon: Icon, title }, index) => (
               <li
                 key={index}
-                className="flex flex-col items-center text-center p-6  border border-[#1765F4] dark:border-[#1765F4] rounded-xl shadow-sm hover:shadow-lg transition-shadow transform hover:bg-lightHover hover:-translate-y-1 cursor-pointer"
+                className="flex flex-col items-center text-center p-6  border border-[#1765F4] dark:border-[#1765F4] rounded-xl shadow-sm hover:shadow-lg transition-shadow transform hover:bg-lightHover hover:-translate-y-1  cursor-pointer"
               >
                 <div className="w-14 h-14 flex items-center justify-center rounded-full bg-[#1765F4] dark:bg-[#1765F4] mb-4">
                   <Icon className="w-7 h-7 text-white " />
                 </div>
-                <h3 className="font-semibold text-lg md:text-base lg:text-2xl text-[#1765F4] dark:text-white-100 mb-2">
+                <h3 className="font-semibold text-sm md:text-base lg:text-xl text-[#1765F4] dark:text-white-100 mb-2">
                   {title}
                 </h3>
               </li>

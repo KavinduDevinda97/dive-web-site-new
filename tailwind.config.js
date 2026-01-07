@@ -19,6 +19,9 @@ module.exports = {
         Ovo: ['Ovo', 'sans-serif'],
         BlackOps: ['BlackOps', 'system-ui'],
       },
+      gridTemplateColumns: {
+        'auto': 'repeat(auto-fit, minmax(250px, 1fr))',
+      },
     },
   },
   plugins: [],
